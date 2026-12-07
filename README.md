@@ -1,12 +1,27 @@
-<div align="center">
-
 ## 김유석 (KIM YUSEOK)
 
-### 신입 AI 엔지니어 — LLM, RAG, VLM, AI 에이전트
+AI의 답을 믿고 쓸 수 있게 하는 방법을 연구하고, 실제로 돌아가는 시스템으로 구현합니다. AI가 근거를 찾아 답하고, 근거가 부족하면 답을 보류하고, 설비를 움직이는 일은 사람의 승인을 받은 뒤에 실행하도록 만듭니다. 석사과정 논문의 실험과 평가 코드, 실행해 볼 수 있는 데모와 앱, 연구실 GPU 서버를 운영하며 만든 도구, 학부 때 만든 웹 서비스를 이곳에 올려 두었습니다.
 
-연구로 검증한 AI 기능을 실제로 쓸 수 있는 서비스까지 연결합니다.
+<div align="center">
 
-<img src="./img/hero.svg" width="100%" alt="회사에서의 쓰임새(사내 지식 Q&amp;A, 영상 관제, 설비 운영, 온디바이스)별 처리 흐름을 한 단계씩 재생합니다. 사용자 질문 → AI 사전 처리 → 서버·데이터 요청 → 근거가 모델 입력으로 → LLM·VLM → 출력 → 사용자. 아래 검증·개선 과정: 평가셋 구축(LLM-as-a-Judge) → 베이스라인 비교(키워드·벡터 검색, Zero-shot 모델) → 지표 측정(nDCG, Faithfulness, AUROC / RAGAS, scikit-learn) → 원인 분석과 수정(가중치, 임계값, LoRA) → 고정·배포(회귀 테스트, pytest, GitHub Actions, Docker) → 다음 개선 주기." />
+<table>
+<tr>
+<th align="center">4편</th>
+<th align="center">5건</th>
+<th align="center">5회</th>
+<th align="center">27건에서 0건</th>
+<th align="center">0.72에서 0.90</th>
+</tr>
+<tr>
+<td align="center">제1저자 논문<br/><sub>SCIE 1, KCI 1, 학술대회 2</sub></td>
+<td align="center">연구과제 참여<br/><sub>국가 연구과제 4, 산학과제 1</sub></td>
+<td align="center">수상<br/><sub>캡스톤 최우수상 등</sub></td>
+<td align="center">영상 질의응답 오답<br/><sub>정답은 140건에서 247건</sub></td>
+<td align="center">문서 검색 정확도<br/><sub>nDCG@10</sub></td>
+</tr>
+</table>
+
+<img src="./img/hero.svg" width="100%" alt="사내 지식 질의응답, 영상 관제, 설비 운영, 온디바이스 네 가지 쓰임새에서 질문을 처리해 답을 내는 흐름과 평가, 개선 과정을 한 단계씩 보여 주는 움직이는 도식" />
 
 <sub><a href="https://namuori.net">포트폴리오 namuori.net</a> &nbsp;|&nbsp; <a href="https://namuori00.github.io/smartfarm-adaptive-rag/">스마트팜 대시보드 데모</a> &nbsp;|&nbsp; <a href="mailto:namuori00@namuori.net">namuori00@namuori.net</a></sub>
 
@@ -16,32 +31,38 @@
 
 ## 대표 프로젝트
 
-| 프로젝트 | 내용 | 핵심 결과 |
-|---|---|---|
-| [**smartfarm-adaptive-rag**](https://github.com/NAMUORI00/smartfarm-adaptive-rag) | 스마트팜 AI 운영 지원 시스템. 질의 적응형 검색(QACT), 승인형 설비 제어(MCP), 3D 운영 대시보드 | nDCG@10 +0.023~0.087, KCI 등재지 제1저자 게재, [라이브 데모](https://namuori00.github.io/smartfarm-adaptive-rag/) |
-| [**multiview-selective-vqa**](https://github.com/NAMUORI00/multiview-selective-vqa) | 근거가 충분할 때만 답하는 다중 시점 CCTV 질의응답 (Qwen3-VL-8B, LoRA) | 잘못된 답 공개 27 → 0건, 정답 공개 +41.2%p, IEEE Access 제1저자 Minor Revision |
-| **smartfarm-state-revalidation** (비공개) | 센서가 바뀐 부분만 다시 쓰는 선택적 답변 수정 (석사학위논문 연구) | 전체 재생성과 같은 응답–상태 일치를 유지하며 다시 생성하는 단위 26.5% 감소 |
-| [**ondevice-medical-rag**](https://github.com/NAMUORI00/ondevice-medical-rag) | 인터넷 없이 Android에서 동작하는 근거 추적형 의료 질의응답 (Gemma 4 E2B) | 학회 발표 제1저자, 근거 검색 평균 4.5ms |
+| 프로젝트 | 무엇을 위한 기술인가 | 구조 | 결과 |
+|---|---|---|---|
+| [**smartfarm-adaptive-rag**](https://github.com/NAMUORI00/smartfarm-adaptive-rag) | 산학과제이자 연구의 테스트베드로 사용한 스마트팜 운영 지원 시스템. 장비와 예산이 제한된 현장에서 LLM 추가 호출 없이 질문에 맞는 문서를 찾고, 설비 제어는 운영자가 승인한 것만 실행 | 키워드, 벡터, 그래프 검색을 질문 유형별로 미리 정한 비중으로 결합. MCP 서버는 조회 도구와 제어 도구를 나누고 모든 요청을 기록 | 세 검색을 같은 비율로 합친 방식보다 nDCG@10이 0.72에서 0.90으로 향상. KCI 등재지 게재, [라이브 데모](https://namuori00.github.io/smartfarm-adaptive-rag/) |
+| [**multiview-selective-vqa**](https://github.com/NAMUORI00/multiview-selective-vqa) | 여러 CCTV가 같은 장면을 찍을 때, 영상에 근거가 보이는 질문에만 답하고 근거가 부족하면 답을 보류 | 화면 선택, 답변 가능 여부 판단, 답변 공개 결정의 3단계. VLM을 LoRA로 미세조정 | 보류 지시만 준 같은 모델보다 오답이 27건에서 0건으로 감소, 정답은 140건에서 247건으로 증가. IEEE Access(SCIE) 게재 |
+| [**smartfarm-state-revalidation**](https://github.com/NAMUORI00/smartfarm-state-revalidation) | 센서와 장치 상태가 바뀌었을 때 답변 전체를 다시 생성하지 않고 영향받은 문장만 다시 생성 | 문장마다 기대는 센서 값과 장치 상태를 연결. 답변을 실행에 쓰기 직전에 상태를 다시 확인 | 전체 재생성과 똑같이 답변이 상태와 일치하면서 다시 생성하는 분량은 26.5% 감소. 국내 학술대회 발표 |
+| [**ondevice-medical-rag**](https://github.com/NAMUORI00/ondevice-medical-rag) | 네트워크가 없는 곳에서도 의료 질문에 답하고 답의 근거를 확인 | Android 기기에 저장한 의료 문답에서 근거를 검색하고, LiteRT-LM으로 Gemma 4 E2B를 실행해 기기 안에서 답변 생성 | 인터넷 권한이 없는 빌드에서 검색부터 답변까지 동작. 국내 학술대회 발표 |
 
-그 밖의 프로젝트: [aerospace-rag](https://github.com/NAMUORI00/aerospace-rag) (Colab 3채널 문서 RAG), [comfyui-docker-installer](https://github.com/NAMUORI00/comfyui-docker-installer) (GPU 서버 ComfyUI 설치 패키지), [music-splitter-web](https://github.com/NAMUORI00/music-splitter-web) (AI 음원 분리 웹 서비스)
+### 그 밖의 프로젝트
+
+- [orvia](https://github.com/NAMUORI00/orvia): 세 연구실이 함께 쓰는 DGX H200 GPU 서버의 관리 대시보드
+- [cross-review-bridge](https://github.com/NAMUORI00/cross-review-bridge): 비밀 정보를 가리고 사람 승인을 거쳐 외부 AI의 코드 검토를 받는 Codex 플러그인
+- [music-splitter-web](https://github.com/NAMUORI00/music-splitter-web): 음원을 올리면 보컬과 악기 등 5개 음원으로 분리해 내려받는 웹 서비스
 
 <br/>
 
 ## 기술 스택
 
 <table>
-<tr><td><b>AI 모델</b></td><td><code>PyTorch</code> <code>Hugging Face Transformers</code> <code>PEFT (LoRA)</code> <code>vLLM</code> <code>Qwen3-VL</code> <code>Gemma</code> <code>MCP</code></td></tr>
-<tr><td><b>검색과 RAG</b></td><td><code>Qdrant</code> <code>FalkorDB</code> <code>BM25</code> <code>Hybrid Search (RRF)</code> <code>RAGAS</code></td></tr>
-<tr><td><b>백엔드</b></td><td><code>Python</code> <code>FastAPI</code> <code>Pydantic</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>pytest</code></td></tr>
-<tr><td><b>인프라</b></td><td><code>Docker</code> <code>GitHub Actions</code> <code>Linux</code> <code>GPU 서버 운영</code></td></tr>
+<tr><td><b>모델 학습과 추론</b></td><td><code>PyTorch</code> <code>Hugging Face Transformers</code> <code>PEFT (LoRA)</code> <code>vLLM</code> <code>LiteRT-LM</code></td></tr>
+<tr><td><b>RAG와 에이전트</b></td><td><code>Qdrant</code> <code>FalkorDB</code> <code>BM25</code> <code>RAGAS</code> <code>MCP</code></td></tr>
+<tr><td><b>백엔드</b></td><td><code>Python</code> <code>FastAPI</code> <code>Flask</code> <code>Pydantic</code> <code>pytest</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code></td></tr>
+<tr><td><b>인프라</b></td><td><code>Docker</code> <code>GitHub Actions</code> <code>Linux</code></td></tr>
 <tr><td><b>프론트엔드</b></td><td><code>React</code> <code>TypeScript</code> <code>Three.js</code></td></tr>
-<tr><td><b>개발 도구</b></td><td><code>Claude Code</code> <code>Codex</code> <code>MCP 서버 개발</code></td></tr>
+<tr><td><b>개발 도구</b></td><td><code>Claude Code</code> <code>Codex</code></td></tr>
 </table>
 
 <br/>
 
 ## 연구 실적
 
-- 김유석, 김용운, 변영철, 「스마트팜 RAG를 위한 질의 적응형 검색 채널 제어」, *한국정보기술학회논문지*, 2026 (KCI 등재지, 제1저자)
-- Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance, *IEEE Access* (제1저자, Minor Revision)
-- 근거 추적형 로컬 RAG 기반 온디바이스 의료 질의응답 시스템, 한국정보기술학회 하계종합학술대회 2026 (제1저자 발표)
+- Yu-Seok Kim, Yong-Woon Kim, Yung-Cheol Byun, Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance, *IEEE Access*, 2026 (SCIE, 제1저자) [DOI](https://doi.org/10.1109/ACCESS.2026.3752095)
+- 김유석, 김용운, 변영철, 스마트팜 RAG를 위한 질의 적응형 검색 채널 제어, *한국정보기술학회논문지* 24(6), 2026 (KCI 등재, 제1저자) [DOI](https://doi.org/10.14801/jkiit.2026.24.6.99)
+- 김유석, 김용운, 윤찬엽, 변영철, 센서 및 장치 상태 변화에 따른 LLM 답변의 부분 갱신 기법, 한국정보기술학회 추계종합학술대회, 2026.11 (제1저자 발표)
+- 김유석, 변영철, 근거 추적형 로컬 RAG 기반 온디바이스 의료 질의응답 시스템, 한국정보기술학회 하계종합학술대회, 2026.06 (제1저자 발표)
+- 김유석, AI 응답 신뢰성 향상을 위한 질의 적응형 RAG와 영상 및 센서 모니터링 기반 응답 처리 연구, 석사학위논문, 2027.02 (학위 취득 예정)

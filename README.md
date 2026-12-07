@@ -1,6 +1,6 @@
 ## 김유석 (KIM YUSEOK)
 
-AI의 답을 믿고 쓸 수 있게 하는 방법을 연구하고, 실제로 돌아가는 시스템으로 구현합니다. AI가 근거를 찾아 답하고, 근거가 부족하면 답을 보류하고, 설비를 움직이는 일은 사람의 승인을 받은 뒤에 실행하도록 만듭니다. 석사과정 논문의 실험과 평가 코드, 실행해 볼 수 있는 데모와 앱, 연구실 GPU 서버를 운영하며 만든 도구, 학부 때 만든 웹 서비스를 이곳에 올려 두었습니다.
+AI의 답을 믿고 쓸 수 있게 하는 방법을 연구하고, 그 방법을 시스템으로 구현합니다. AI가 근거를 찾아 답하고, 근거가 부족하면 답을 보류하고, 설비를 움직이는 일은 사람의 승인을 받은 뒤에 실행하도록 만듭니다. 석사과정 논문의 실험과 평가 코드, 웹 데모와 Android 앱, 연구실 GPU 서버를 운영하며 만든 도구, 학부 때 만든 웹 서비스를 이곳에 올려 두었습니다.
 
 <div align="center">
 
@@ -13,11 +13,11 @@ AI의 답을 믿고 쓸 수 있게 하는 방법을 연구하고, 실제로 돌�
 <th align="center">0.72에서 0.90</th>
 </tr>
 <tr>
-<td align="center">제1저자 논문<br/><sub>SCIE 1, KCI 1, 학술대회 2</sub></td>
+<td align="center">제1저자 논문<br/><sub>SCIE 1, KCI 1, 국내 학술대회 2</sub></td>
 <td align="center">연구과제 참여<br/><sub>국가 연구과제 4, 산학과제 1</sub></td>
 <td align="center">수상<br/><sub>캡스톤 최우수상 등</sub></td>
-<td align="center">영상 질의응답 오답<br/><sub>정답은 140건에서 247건</sub></td>
-<td align="center">문서 검색 정확도<br/><sub>nDCG@10</sub></td>
+<td align="center">영상 질의응답 오답<br/><sub>보류 지시만 준 같은 모델 대비</sub></td>
+<td align="center">문서 검색 품질<br/><sub>nDCG@10, 같은 비율 결합 대비</sub></td>
 </tr>
 </table>
 
@@ -33,15 +33,15 @@ AI의 답을 믿고 쓸 수 있게 하는 방법을 연구하고, 실제로 돌�
 
 | 프로젝트 | 무엇을 위한 기술인가 | 구조 | 결과 |
 |---|---|---|---|
-| [**smartfarm-adaptive-rag**](https://github.com/NAMUORI00/smartfarm-adaptive-rag) | 산학과제이자 연구의 테스트베드로 사용한 스마트팜 운영 지원 시스템. 장비와 예산이 제한된 현장에서 LLM 추가 호출 없이 질문에 맞는 문서를 찾고, 설비 제어는 운영자가 승인한 것만 실행 | 키워드, 벡터, 그래프 검색을 질문 유형별로 미리 정한 비중으로 결합. MCP 서버는 조회 도구와 제어 도구를 나누고 모든 요청을 기록 | 세 검색을 같은 비율로 합친 방식보다 nDCG@10이 0.72에서 0.90으로 향상. KCI 등재지 게재, [라이브 데모](https://namuori00.github.io/smartfarm-adaptive-rag/) |
+| [**smartfarm-adaptive-rag**](https://github.com/NAMUORI00/smartfarm-adaptive-rag) | 산학과제이자 연구의 테스트베드로 사용한 스마트팜 운영 지원 시스템. 장비와 예산이 제한된 현장에서 LLM 추가 호출 없이 질문에 맞는 문서를 찾고, 설비 제어는 운영자가 승인한 것만 실행 | 키워드, 벡터, 그래프 검색을 질문 유형별로 미리 정한 비중으로 결합. MCP 서버는 조회 도구와 제어 도구를 나누고 모든 요청을 기록 | 세 검색을 같은 비율로 합친 방식보다 nDCG@10이 0.72에서 0.90으로 향상. 운영 흐름은 스마트팜 모의 환경에서 검증. KCI 등재지 게재, [라이브 데모](https://namuori00.github.io/smartfarm-adaptive-rag/) |
 | [**multiview-selective-vqa**](https://github.com/NAMUORI00/multiview-selective-vqa) | 여러 CCTV가 같은 장면을 찍을 때, 영상에 근거가 보이는 질문에만 답하고 근거가 부족하면 답을 보류 | 화면 선택, 답변 가능 여부 판단, 답변 공개 결정의 3단계. VLM을 LoRA로 미세조정 | 보류 지시만 준 같은 모델보다 오답이 27건에서 0건으로 감소, 정답은 140건에서 247건으로 증가. IEEE Access(SCIE) 게재 |
-| [**smartfarm-state-revalidation**](https://github.com/NAMUORI00/smartfarm-state-revalidation) | 센서와 장치 상태가 바뀌었을 때 답변 전체를 다시 생성하지 않고 영향받은 문장만 다시 생성 | 문장마다 기대는 센서 값과 장치 상태를 연결. 답변을 실행에 쓰기 직전에 상태를 다시 확인 | 전체 재생성과 똑같이 답변이 상태와 일치하면서 다시 생성하는 분량은 26.5% 감소. 국내 학술대회 발표 |
-| [**ondevice-medical-rag**](https://github.com/NAMUORI00/ondevice-medical-rag) | 네트워크가 없는 곳에서도 의료 질문에 답하고 답의 근거를 확인 | Android 기기에 저장한 의료 문답에서 근거를 검색하고, LiteRT-LM으로 Gemma 4 E2B를 실행해 기기 안에서 답변 생성 | 인터넷 권한이 없는 빌드에서 검색부터 답변까지 동작. 국내 학술대회 발표 |
+| [**smartfarm-state-revalidation**](https://github.com/NAMUORI00/smartfarm-state-revalidation) | 센서와 장치 상태가 바뀌었을 때 AI 답변 전체를 새로 만들지 않고 영향받은 문장만 다시 생성 | 문장마다 의존하는 센서 값과 장치 상태를 연결. 답변을 실행에 쓰기 직전에 상태를 다시 확인 | 모의 시나리오 110개 모두에서 전체 재생성과 똑같이 답변이 상태와 일치, 다시 생성하는 답변 단위는 26.5% 감소. 국내 학술대회 발표 |
+| [**ondevice-medical-rag**](https://github.com/NAMUORI00/ondevice-medical-rag) | 네트워크가 없는 곳에서도 의료 질문에 답하고 답의 근거를 확인 | Android 기기에 저장한 의료 문답에서 근거를 검색하고, LiteRT-LM으로 Gemma 4 E2B를 실행해 기기 안에서 답변을 생성한 뒤 근거와 함께 표시 | 인터넷 권한이 없는 빌드로 에뮬레이터에서 검색부터 답변까지 동작 확인. 국내 학술대회 발표 |
 
 ### 그 밖의 프로젝트
 
 - [orvia](https://github.com/NAMUORI00/orvia): 세 연구실이 함께 쓰는 DGX H200 GPU 서버의 관리 대시보드
-- [cross-review-bridge](https://github.com/NAMUORI00/cross-review-bridge): 비밀 정보를 가리고 사람 승인을 거쳐 외부 AI의 코드 검토를 받는 Codex 플러그인
+- [cross-review-bridge](https://github.com/NAMUORI00/cross-review-bridge): 흔한 비밀 정보 형식을 가린 뒤 사람 승인을 거쳐 외부 AI의 검토를 받는 Codex 플러그인
 - [music-splitter-web](https://github.com/NAMUORI00/music-splitter-web): 음원을 올리면 보컬과 악기 등 5개 음원으로 분리해 내려받는 웹 서비스
 
 <br/>

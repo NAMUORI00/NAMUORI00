@@ -40,7 +40,7 @@
 
 ### 그 밖의 프로젝트
 
-- [gpu-server-portal](https://github.com/NAMUORI00/gpu-server-portal): 세 연구실이 함께 쓰는 DGX H200 GPU 서버의 관리 대시보드
+- [gpu-server-portal](https://github.com/NAMUORI00/gpu-server-portal): 네 연구실이 함께 쓰는 DGX H200 GPU 서버의 관리 대시보드
 - [cross-review-bridge](https://github.com/NAMUORI00/cross-review-bridge): 흔한 비밀 정보 형식을 가린 뒤 사람 승인을 거쳐 외부 AI의 검토를 받는 Codex 플러그인
 - [music-splitter-web](https://github.com/NAMUORI00/music-splitter-web): 음원을 올리면 보컬과 악기 등 5개 음원으로 분리해 내려받는 웹 서비스
 

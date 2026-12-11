@@ -1,6 +1,8 @@
 ## 김유석 (KIM YUSEOK)
 
-석사과정에서 AI의 답을 믿고 쓸 수 있게 하는 방법을 연구했고, 그 방법을 시스템으로 구현했습니다. 산학과제에서 질문에 맞는 근거를 찾아 답하도록 RAG 검색을 최적화하고, 설비를 움직이는 일은 사람의 승인을 받은 뒤에 실행하도록 만든 것이 시작이었습니다. 그 뒤로 근거가 부족하면 답을 보류하는 영상 질의응답과, 센서와 장치 상태가 바뀌면 영향받은 문장만 다시 쓰는 답변 갱신으로 연구를 넓혔습니다. 이 연구들로 여러 편의 논문과 석사학위논문을 썼고, RAG 검색 최적화는 특허 작업으로도 이어졌습니다. 논문의 실험과 평가 코드, 웹 데모와 Android 앱, 연구실 GPU 서버를 운영하며 만든 도구, 학부 때 만든 웹 서비스를 이곳에 올려 두었습니다.
+석사과정에서 AI의 답을 믿고 쓸 수 있게 하는 방법을 연구했고, 그 방법을 시스템으로 구현했습니다. 산학과제에서 질문에 맞는 근거를 찾아 답하도록 RAG 검색을 최적화하고, 설비 제어는 운영자가 승인한 것만 실행하는 MCP 서버를 만든 것이 시작이었습니다. 그 뒤로 근거가 부족하면 답을 보류하는 영상 질의응답과, 센서와 장치 상태가 바뀌면 영향받은 문장만 다시 쓰는 답변 갱신으로 연구를 넓혔습니다. 두 연구에서는 실험에 앞서 평가 문항과 비교 기준부터 정해 두었습니다. 이 연구들로 여러 편의 논문과 석사학위논문을 썼고, RAG 검색 최적화는 특허 작업으로도 이어졌습니다.
+
+과제와 연구에서 만든 기능은 GitHub Actions로 자동 테스트하고 FastAPI와 Docker로 배포했습니다. 최근에는 Claude Code, Codex 같은 코딩 에이전트를 써서 개발했고, 설계안을 먼저 세운 뒤 여러 에이전트와 AI 모델에 반론을 내게 해 빈틈을 찾고 남은 지적은 실험으로 다시 확인했습니다. 논문의 실험과 평가 코드, 웹 데모와 Android 앱, GPU 서버 운영 도구와 코딩 에이전트 플러그인, Unity로 만든 VRChat 월드, 학부 때 만든 웹 서비스를 이곳에 올려 두었습니다.
 
 <div align="center">
 
@@ -41,7 +43,9 @@
 ### 그 밖의 프로젝트
 
 - [gpu-server-portal](https://github.com/NAMUORI00/gpu-server-portal): 네 연구실이 함께 쓰는 DGX H200 GPU 서버의 관리 대시보드
+- [comfyui-docker-installer](https://github.com/NAMUORI00/comfyui-docker-installer): GPU 서버에 생성형 이미지 AI 도구 ComfyUI를 Docker로 설치해 인증을 거쳐서만 접속하게 하고, 설치 상태를 검증하는 패키지
 - [cross-review-bridge](https://github.com/NAMUORI00/cross-review-bridge): 흔한 비밀 정보 형식을 가린 뒤 사람 승인을 거쳐 외부 AI의 검토를 받는 Codex 플러그인
+- [JejuCozyLoft](https://github.com/NAMUORI00/JejuCozyLoft), [JejuTideHouse](https://github.com/NAMUORI00/JejuTideHouse): 코딩 에이전트에게 Blender와 Unity 절차 생성 스크립트를 짜게 해 만든 VRChat 월드 두 곳, 눈 내리는 제주 마을의 집과 제주 앞바다의 수상주택
 - [music-splitter-web](https://github.com/NAMUORI00/music-splitter-web): 음원을 올리면 보컬과 악기 등 5개 음원으로 분리해 내려받는 웹 서비스
 
 <br/>

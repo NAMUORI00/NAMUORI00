@@ -30,7 +30,7 @@
 | [**스마트팜 문서 검색 RAG**](https://github.com/NAMUORI00/smartfarm-adaptive-rag)<br/>질문 유형에 맞춰 키워드, 벡터, 그래프 검색의 비중을 바꿔 근거 문서를 찾는 검색 시스템<br/><sub>산학과제, KCI 학술지 게재, 제1저자</sub><br/><sub>FastAPI, Qdrant, FalkorDB, MCP, RAGAS, Docker</sub> | **검색 정확도(nDCG@10) 0.72&nbsp;→&nbsp;0.81**<br/><sub><img src="./img/bar-base.svg" width="86" height="10" alt=""> 0.72 같은 비율로 합침</sub><br/><sub><img src="./img/bar-result.svg" width="97" height="10" alt=""> <b>0.81 질문 유형별 비중</b></sub><br/><sub>세 검색을 같은 비율로 합친 방식과 비교</sub><br/>**응답 시간 11.5&#8288;초&nbsp;→&nbsp;8.5&#8288;초**<br/><sub><img src="./img/bar-base.svg" width="115" height="10" alt=""> 11.5초 질문마다 LLM으로 결정</sub><br/><sub><img src="./img/bar-result.svg" width="85" height="10" alt=""> <b>8.5초 저장한 비중 사용</b></sub><br/><sub>Jetson AGX Orin, 질문마다 LLM으로 비중을 정하는 방식과 비교</sub> |
 | [**LLM 답변 부분 갱신**](https://github.com/NAMUORI00/smartfarm-state-revalidation)<br/>센서 값이 바뀌면 영향받은 문장만 다시 쓰는 답변 갱신 기법<br/><sub>한국정보기술학회 추계학술대회 발표, 제1저자</sub><br/><sub>Python, Qwen3-VL, pytest</sub> | **생성한 문장 26.5% 감소**<br/><sub><img src="./img/bar-base.svg" width="106" height="10" alt=""> 6.18개 전체 다시 쓰기</sub><br/><sub><img src="./img/bar-result.svg" width="78" height="10" alt=""> <b>4.55개 바뀐 문장만 다시 쓰기</b></sub><br/><sub>시나리오 110개, 답변 전체를 다시 쓰는 방식과 비교</sub> |
 | [**온디바이스 의료 질의응답 앱**](https://github.com/NAMUORI00/ondevice-medical-rag)<br/>인터넷 없이 스마트폰 안에서 근거를 찾아 답하는 안드로이드 앱<br/><sub>한국정보기술학회 하계학술대회 발표, 제1저자</sub><br/><sub>Kotlin, LiteRT-LM, Gemma&nbsp;4, RAGAS</sub> | **답변 관련성(RAGAS) 0.52&nbsp;→&nbsp;0.69**<br/><sub><img src="./img/bar-base.svg" width="62" height="10" alt=""> 0.52 모델만 사용</sub><br/><sub><img src="./img/bar-result.svg" width="83" height="10" alt=""> <b>0.69 근거 검색 결합</b></sub><br/><sub>같은 모델에서 근거 검색 전후 비교, PC에서 측정</sub> |
-| [**GPU 서버 관리 시스템**](https://github.com/NAMUORI00/gpu-server-portal)<br/>DGX H200 한 대를 연구실별 컨테이너로 나누고 계정과 자원을 관리하는 웹 시스템<br/><sub>학과 공용 서버 운영, 연구실 4곳과 계정 19개, 2025.06 ~ 현재</sub><br/><sub>Flask, Docker, NVIDIA&nbsp;DGX, Linux</sub> | **약 7억 원 장비 한 대를 연구실 네 곳이 사용**<br/><sub>같은 GPU 8장의 AWS 대여료는 월 약 6천만 원</sub><br/>**업데이트 5회, 연구 작업 중단 0&#8288;건**<br/><sub>교체 전후의 컨테이너와 GPU 작업을 비교해 확인</sub> |
+| [**GPU 서버 관리 시스템**](https://github.com/NAMUORI00/gpu-server-portal)<br/>DGX H200 한 대를 연구실별 컨테이너로 나누고 계정과 자원을 관리하는 웹 시스템<br/><sub>학과 공용 서버 운영, 연구실 4곳과 계정 19개, 2025.06 ~ 현재</sub><br/><sub>Flask, Docker, NVIDIA&nbsp;DGX, Linux</sub> | **약 7억 원 장비 한 대를 연구실 네 곳이 사용**<br/><sub>같은 GPU 8장의 AWS 대여료는 월 약 6천만 원</sub><br/>**업데이트 5회, 연구 작업 중단 0&#8288;건**<br/><sub>업데이트 전후의 컨테이너와 GPU 작업을 비교해 확인</sub> |
 
 ### 기타 프로젝트
 
@@ -51,9 +51,9 @@
 ## 기술 스택
 
 <table>
-<tr><td><b>RAG, 문서 검색</b></td><td><code>Python</code> <code>FastAPI</code> <code>Qdrant</code> <code>FalkorDB</code> <code>LangChain</code> <code>RAGAS</code></td></tr>
-<tr><td><b>AI 에이전트, MCP</b></td><td><code>MCP</code> <code>Claude Code</code> <code>Codex</code> <code>GitHub Copilot</code> <code>Antigravity</code> <code>OpenCode</code> <code>Pi</code> <code>Oh My Pi</code></td></tr>
+<tr><td><b>RAG, MCP</b></td><td><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>Qdrant</code> <code>FalkorDB</code> <code>LangChain</code> <code>RAGAS</code></td></tr>
 <tr><td><b>모델 학습, 서빙</b></td><td><code>PyTorch</code> <code>Hugging Face</code> <code>Qwen3-VL</code> <code>LoRA</code> <code>vLLM</code> <code>Ollama</code> <code>LiteRT-LM</code></td></tr>
 <tr><td><b>백엔드, 인프라</b></td><td><code>Flask</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>Docker</code> <code>GitHub Actions</code> <code>Linux</code> <code>NVIDIA DGX</code></td></tr>
 <tr><td><b>프론트엔드, 모바일</b></td><td><code>TypeScript</code> <code>React</code> <code>Three.js</code> <code>Vue.js</code> <code>Kotlin</code> <code>Android</code></td></tr>
+<tr><td><b>AI 코딩 에이전트</b></td><td><code>Claude Code</code> <code>Codex</code> <code>GitHub Copilot</code> <code>Antigravity</code> <code>OpenCode</code> <code>Pi</code> <code>Oh My Pi</code></td></tr>
 </table>

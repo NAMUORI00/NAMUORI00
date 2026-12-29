@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="50" viewBox="0 0 300 50" role="img" aria-label="검색 정확도(nDCG@10): 같은 비율로 합침 0.72, 질문 유형별 비중 0.81" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Malgun Gothic&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif" font-size="12">
+<text x="0" y="17" fill="#1f2328">같은 비율로 합침</text>
+<path d="M105.2 7h113.6a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-113.6z" fill="#b3b8ae"/>
+<text x="227.8" y="17" fill="#1f2328">0.72</text>
+<text x="0" y="41" fill="#1f2328" font-weight="600">질문 유형별 비중</text>
+<path d="M105.2 31h128.2a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-128.2z" fill="#1d7a55"/>
+<text x="242.4" y="41" fill="#1f2328" font-weight="600">0.81</text>
+<path d="M104.7 1V49" stroke="#d1d9e0"/>
+</svg>

@@ -6,12 +6,12 @@
 
 | 구분 | 건&#8288;수 | 내용 |
 |---|---:|---|
-| 제1저자 논문 | **4&#8288;편** | IEEE Access(SCIE) 1편, KCI 1편, 국내 학술대회 2편 |
-| 특허 출원 준비 | **1&#8288;건** | RAG 문서 검색 방법, 특허사무소 명세서 검토 단계 |
-| 연구과제 | **5&#8288;건** | 기업 산학과제 1건, 국가 연구과제 4건 |
-| 연구실 공용 GPU 서버 운영 | **4&#8288;곳** | DGX H200 한 대, 2025.06 ~ 현재 |
-| 개발 인턴 | **3&#8288;회** | 카카오 AI, 틸론소프트 백엔드와 프론트엔드 |
-| 수상 | **5&#8288;회** | 캡스톤 최우수상과 우수상, 해커톤 우수상 등 |
+| 제1저자 논문 | **4&#8288;편** | IEEE Access(SCIE) 1편, KCI 1편, 국내 학술대회 2편<br/><sub>영상 질의응답 VLM, 문서 검색 RAG, LLM 답변 갱신, 온디바이스 AI</sub> |
+| 특허 출원 준비 | **1&#8288;건** | 스마트팜 RAG에 적용한 문서 검색 방법<br/><sub>발명신고와 선행기술조사 완료, 특허사무소 명세서 검토 중</sub> |
+| 연구과제 | **5&#8288;건** | 기업 산학과제 1건, 국가 연구과제 4건<br/><sub>산학과제에서 기업 인터뷰, 설계, 개발, 배포, 품질 평가 수행</sub> |
+| 연구실 공용 GPU 서버 운영 | **4&#8288;곳** | 약 7억 원 장비인 NVIDIA DGX H200(GPU 8장), 2025.06 ~ 현재<br/><sub>연구실마다 서버를 사는 대신 한 대를 나눠 쓰도록 구성, 계정과 사용량 관리 웹 자체 개발</sub> |
+| 개발 인턴 | **3&#8288;회** | 카카오 AI 1회, 틸론소프트 풀스택 2회<br/><sub>악보 변환 AI 웹 서비스 배포, Spring Boot 게시판 개발, VDI 차세대 설계와 고도화 참여</sub> |
+| 수상 | **5&#8288;회** | 캡스톤 최우수상과 우수상, 해커톤 우수상 등<br/><sub>캡스톤 두 번 모두 팀장, 앱 서버와 장치 펌웨어 개발</sub> |
 
 <div align="center">
 
@@ -25,18 +25,18 @@
 
 | 프로젝트 | 결과 |
 |---|---|
-| [**CCTV 영상 질의응답 VLM**](https://github.com/NAMUORI00/multiview-selective-vqa)<br/>근거가 화면에 보일 때만 답하고, 가려져 있으면 답을 보류하는 영상 질의응답 모델<br/><sub>IEEE Access(SCIE) 게재, 제1저자</sub><br/><sub>PyTorch, Qwen3-VL, LoRA, vLLM, Docker</sub> | **오답 27&#8288;건&nbsp;→&nbsp;0건**<br/>**정답 140&#8288;건&nbsp;→&nbsp;247&#8288;건**<br/><sub>260문항, 보류 프롬프트만 넣은 같은 모델과 비교</sub> |
-| [**스마트팜 AI 업무 지원 시스템**](https://github.com/NAMUORI00/smartfarm-adaptive-rag)<br/>재배 문서, 카메라, 센서를 근거로 답하고, 승인받은 설비 제어만 실행하는 온실 운영 시스템<br/><sub>석사학위논문, [데모](https://namuori00.github.io/smartfarm-adaptive-rag/)</sub><br/><sub>FastAPI, MCP, Qdrant, vLLM, Docker, React, Three.js</sub> | **검색 정확도(nDCG@10) 0.72&nbsp;→&nbsp;0.90**<br/><sub>세 검색을 같은 비율로 합친 방식과 비교</sub><br/>**시스템 요구사항 6가지 모두 충족**<br/><sub>스마트팜 모의 환경에서 기능 검증</sub> |
-| [**스마트팜 문서 검색 RAG**](https://github.com/NAMUORI00/smartfarm-adaptive-rag)<br/>질문 유형에 맞춰 키워드, 벡터, 그래프 검색의 비중을 바꿔 근거 문서를 찾는 검색 시스템<br/><sub>산학과제, KCI 학술지 게재, 제1저자</sub><br/><sub>FastAPI, Qdrant, FalkorDB, MCP, RAGAS, Docker</sub> | **검색 정확도(nDCG@10) 0.72&nbsp;→&nbsp;0.81**<br/><sub>세 검색을 같은 비율로 합친 방식과 비교</sub><br/>**응답 시간 11.5&#8288;초&nbsp;→&nbsp;8.5&#8288;초**<br/><sub>Jetson AGX Orin, 질문마다 LLM으로 비중을 정하는 방식과 비교</sub> |
-| [**LLM 답변 부분 갱신**](https://github.com/NAMUORI00/smartfarm-state-revalidation)<br/>센서 값이 바뀌면 영향받은 문장만 다시 쓰는 답변 갱신 기법<br/><sub>한국정보기술학회 추계학술대회 발표, 제1저자</sub><br/><sub>Python, Qwen3-VL, pytest</sub> | **생성한 문장 26.5% 감소**<br/><sub>시나리오 110개, 답변 전체를 다시 쓰는 방식과 비교</sub> |
-| [**온디바이스 의료 질의응답 앱**](https://github.com/NAMUORI00/ondevice-medical-rag)<br/>인터넷 없이 스마트폰 안에서 근거를 찾아 답하는 안드로이드 앱<br/><sub>한국정보기술학회 하계학술대회 발표, 제1저자</sub><br/><sub>Kotlin, LiteRT-LM, Gemma&nbsp;4, RAGAS</sub> | **답변 관련성(RAGAS) 0.52&nbsp;→&nbsp;0.69**<br/><sub>같은 모델에서 근거 검색 전후 비교, PC에서 측정</sub> |
-| [**GPU 서버 관리 시스템**](https://github.com/NAMUORI00/gpu-server-portal)<br/>DGX H200 한 대를 연구실별 컨테이너로 나누고 계정과 자원을 관리하는 웹 시스템<br/><sub>학과 공용 서버 운영, 2025.06 ~ 현재</sub><br/><sub>Flask, Docker, NVIDIA&nbsp;DGX, Linux</sub> | **연구실 네 곳이 같은 절차로 GPU 8장 사용**<br/><sub>실행 중인 컨테이너를 멈추지 않고 새 기능 반영</sub> |
+| [**CCTV 영상 질의응답 VLM**](https://github.com/NAMUORI00/multiview-selective-vqa)<br/>근거가 화면에 보일 때만 답하고, 가려져 있으면 답을 보류하는 영상 질의응답 모델<br/><sub>IEEE Access(SCIE) 게재, 제1저자</sub><br/><sub>PyTorch, Qwen3-VL, LoRA, vLLM, Docker</sub> | **오답 27&#8288;건&nbsp;→&nbsp;0건**<br/>**정답 140&#8288;건&nbsp;→&nbsp;247&#8288;건**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/vlm-answers-dark.svg"><img src="./img/vlm-answers.svg" width="300" alt="보류 프롬프트만 넣은 모델: 정답 140, 오답 27, 보류 93. 학습한 모델: 정답 247, 오답 0, 보류 13"></picture><br/><sub>260문항, 보류 프롬프트만 넣은 같은 모델과 비교</sub> |
+| [**스마트팜 AI 업무 지원 시스템**](https://github.com/NAMUORI00/smartfarm-adaptive-rag)<br/>재배 문서, 카메라, 센서를 근거로 답하고, 승인받은 설비 제어만 실행하는 온실 운영 시스템<br/><sub>석사학위논문, [데모](https://namuori00.github.io/smartfarm-adaptive-rag/)</sub><br/><sub>FastAPI, MCP, Qdrant, vLLM, Docker, React, Three.js</sub> | **검색 정확도(nDCG@10) 0.72&nbsp;→&nbsp;0.90**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/farm-search-dark.svg"><img src="./img/farm-search.svg" width="300" alt="같은 비율로 합침 0.72, 질문 유형별 비중 0.81, 질문마다 비중 조절 0.90"></picture><br/><sub>세 검색을 같은 비율로 합친 방식과 비교</sub><br/>**시스템 요구사항 6가지 모두 충족**<br/><sub>스마트팜 모의 환경에서 기능 검증</sub> |
+| [**스마트팜 문서 검색 RAG**](https://github.com/NAMUORI00/smartfarm-adaptive-rag)<br/>질문 유형에 맞춰 키워드, 벡터, 그래프 검색의 비중을 바꿔 근거 문서를 찾는 검색 시스템<br/><sub>산학과제, KCI 학술지 게재, 제1저자</sub><br/><sub>FastAPI, Qdrant, FalkorDB, MCP, RAGAS, Docker</sub> | **검색 정확도(nDCG@10) 0.72&nbsp;→&nbsp;0.81**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/rag-search-dark.svg"><img src="./img/rag-search.svg" width="300" alt="같은 비율로 합침 0.72, 질문 유형별 비중 0.81"></picture><br/><sub>세 검색을 같은 비율로 합친 방식과 비교</sub><br/>**응답 시간 11.5&#8288;초&nbsp;→&nbsp;8.5&#8288;초**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/rag-time-dark.svg"><img src="./img/rag-time.svg" width="300" alt="질문마다 LLM으로 결정 11.5초, 저장한 비중 사용 8.5초"></picture><br/><sub>Jetson AGX Orin, 질문마다 LLM으로 비중을 정하는 방식과 비교</sub> |
+| [**LLM 답변 부분 갱신**](https://github.com/NAMUORI00/smartfarm-state-revalidation)<br/>센서 값이 바뀌면 영향받은 문장만 다시 쓰는 답변 갱신 기법<br/><sub>한국정보기술학회 추계학술대회 발표, 제1저자</sub><br/><sub>Python, Qwen3-VL, pytest</sub> | **생성한 문장 26.5% 감소**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/revision-sentences-dark.svg"><img src="./img/revision-sentences.svg" width="300" alt="전체 다시 쓰기 6.18개, 바뀐 문장만 다시 쓰기 4.55개"></picture><br/><sub>시나리오 110개, 답변 전체를 다시 쓰는 방식과 비교</sub> |
+| [**온디바이스 의료 질의응답 앱**](https://github.com/NAMUORI00/ondevice-medical-rag)<br/>인터넷 없이 스마트폰 안에서 근거를 찾아 답하는 안드로이드 앱<br/><sub>한국정보기술학회 하계학술대회 발표, 제1저자</sub><br/><sub>Kotlin, LiteRT-LM, Gemma&nbsp;4, RAGAS</sub> | **답변 관련성(RAGAS) 0.52&nbsp;→&nbsp;0.69**<br/><picture><source media="(prefers-color-scheme: dark)" srcset="./img/app-relevancy-dark.svg"><img src="./img/app-relevancy.svg" width="300" alt="모델만 사용 0.52, 근거 검색 결합 0.69"></picture><br/><sub>같은 모델에서 근거 검색 전후 비교, PC에서 측정</sub> |
+| [**GPU 서버 관리 시스템**](https://github.com/NAMUORI00/gpu-server-portal)<br/>DGX H200 한 대를 연구실별 컨테이너로 나누고 계정과 자원을 관리하는 웹 시스템<br/><sub>학과 공용 서버 운영, 연구실 4곳과 계정 19개, 2025.06 ~ 현재</sub><br/><sub>Flask, Docker, NVIDIA&nbsp;DGX, Linux</sub> | **약 7억 원 장비 한 대를 연구실 네 곳이 사용**<br/><sub>같은 GPU 8장의 AWS 대여료는 월 약 6천만 원</sub><br/>**업데이트 5회, 연구 작업 중단 0&#8288;건**<br/><sub>교체 전후의 컨테이너와 GPU 작업을 비교해 확인</sub> |
 
 ### 기타 프로젝트
 
 - [항공우주 문서 RAG](https://github.com/NAMUORI00/aerospace-rag): 키워드, 벡터, 그래프 검색을 합쳐 항공우주 업무 문서에서 답을 찾는 RAG
 - [AI 교차 검토 도구](https://github.com/NAMUORI00/cross-review-bridge): 비밀 정보를 가리고 사람이 승인한 내용만 외부 AI에 보내 검토받는 Codex 플러그인
-- [AI 음원 분리 서비스](https://github.com/NAMUORI00/music-splitter-web): 올린 음원을 보컬, 드럼, 베이스, 피아노, 나머지 소리로 나눠 내려받는 웹 서비스
+- [AI 음원 분리 서비스](https://github.com/NAMUORI00/music-splitter-web): 올린 음원을 보컬과 악기별 소리로 나눠 내려받는 웹 서비스
 - [음악 코딩 장갑](https://github.com/NAMUORI00/golden-glove): 손가락 움직임으로 연주하는 장갑형 키트, 2023 캡스톤 최우수상
 - [음식 영양정보 앱](https://github.com/NAMUORI00/food-scan): 음식 사진을 인식해 영양정보를 보여 주는 앱, 2022 캡스톤 우수상
 
@@ -52,7 +52,7 @@
 
 <table>
 <tr><td><b>RAG, 문서 검색</b></td><td><code>Python</code> <code>FastAPI</code> <code>Qdrant</code> <code>FalkorDB</code> <code>LangChain</code> <code>RAGAS</code></td></tr>
-<tr><td><b>AI 에이전트, MCP</b></td><td><code>MCP</code> <code>Claude Code</code> <code>Codex</code></td></tr>
+<tr><td><b>AI 에이전트, MCP</b></td><td><code>MCP</code> <code>Claude Code</code> <code>Codex</code> <code>GitHub Copilot</code> <code>Antigravity</code> <code>OpenCode</code> <code>Pi</code> <code>Oh My Pi</code></td></tr>
 <tr><td><b>모델 학습, 서빙</b></td><td><code>PyTorch</code> <code>Hugging Face</code> <code>Qwen3-VL</code> <code>LoRA</code> <code>vLLM</code> <code>Ollama</code> <code>LiteRT-LM</code></td></tr>
 <tr><td><b>백엔드, 인프라</b></td><td><code>Flask</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>Docker</code> <code>GitHub Actions</code> <code>Linux</code> <code>NVIDIA DGX</code></td></tr>
 <tr><td><b>프론트엔드, 모바일</b></td><td><code>TypeScript</code> <code>React</code> <code>Three.js</code> <code>Vue.js</code> <code>Kotlin</code> <code>Android</code></td></tr>

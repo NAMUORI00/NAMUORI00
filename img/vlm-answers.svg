@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" role="img" aria-label="260문항의 답변 결과: 보류 프롬프트만 넣은 모델 정답 140, 오답 27, 보류 93; 학습한 모델 정답 247, 오답 0, 보류 13" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Malgun Gothic&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif" font-size="12">
+<rect x="0.0" y="4" width="9" height="9" rx="1.5" fill="#1d7a55"/><text x="13.0" y="13" fill="#59636e">정답</text>
+<rect x="49.7" y="4" width="9" height="9" rx="1.5" fill="#b83a2e"/><text x="62.7" y="13" fill="#59636e">오답</text>
+<rect x="99.4" y="4" width="9" height="9" rx="1.5" fill="#b3b8ae"/><text x="112.4" y="13" fill="#59636e">보류</text>
+<text x="0" y="34" fill="#1f2328">보류 프롬프트만 넣은 모델</text>
+<rect x="0.0" y="40" width="159.4" height="17" rx="2" fill="#1d7a55"/>
+<text x="6.0" y="53" fill="#ffffff" font-weight="600">140</text>
+<rect x="161.4" y="40" width="30.7" height="17" rx="2" fill="#b83a2e"/>
+<text x="167.4" y="53" fill="#ffffff" font-weight="600">27</text>
+<rect x="194.1" y="40" width="105.9" height="17" rx="2" fill="#b3b8ae"/>
+<text x="200.1" y="53" fill="#1f2328" font-weight="600">93</text>
+<text x="0" y="74" fill="#1f2328" font-weight="600">학습한 모델</text>
+<text x="300" y="74" text-anchor="end" fill="#1f2328">오답 0, 보류 13</text>
+<rect x="0.0" y="80" width="283.1" height="17" rx="2" fill="#1d7a55"/>
+<text x="6.0" y="93" fill="#ffffff" font-weight="600">247</text>
+<rect x="285.1" y="80" width="14.9" height="17" rx="2" fill="#b3b8ae"/>
+</svg>

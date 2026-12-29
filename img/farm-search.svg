@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74" role="img" aria-label="농업 질문의 검색 정확도(nDCG@10): 같은 비율로 합침 0.72, 질문 유형별 비중 0.81, 질문마다 비중 조절 0.90" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Malgun Gothic&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif" font-size="12">
+<text x="0" y="17" fill="#1f2328">같은 비율로 합침</text>
+<path d="M117.5 7h104.7a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-104.7z" fill="#b3b8ae"/>
+<text x="231.3" y="17" fill="#1f2328">0.72</text>
+<text x="0" y="41" fill="#1f2328">질문 유형별 비중</text>
+<path d="M117.5 31h118.2a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-118.2z" fill="#b3b8ae"/>
+<text x="244.7" y="41" fill="#1f2328">0.81</text>
+<text x="0" y="65" fill="#1f2328" font-weight="600">질문마다 비중 조절</text>
+<path d="M117.5 55h131.7a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-131.7z" fill="#1d7a55"/>
+<text x="258.2" y="65" fill="#1f2328" font-weight="600">0.90</text>
+<path d="M117.0 1V73" stroke="#d1d9e0"/>
+</svg>

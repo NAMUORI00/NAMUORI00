@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="50" viewBox="0 0 300 50" role="img" aria-label="답변 관련성(RAGAS): 모델만 사용 0.52, 근거 검색 결합 0.69" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Apple SD Gothic Neo&#x27;,&#x27;Malgun Gothic&#x27;,&#x27;Noto Sans KR&#x27;,sans-serif" font-size="12">
+<text x="0" y="17" fill="#1f2328">모델만 사용</text>
+<path d="M92.8 7h87.7a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-87.7z" fill="#b3b8ae"/>
+<text x="189.5" y="17" fill="#1f2328">0.52</text>
+<text x="0" y="41" fill="#1f2328" font-weight="600">근거 검색 결합</text>
+<path d="M92.8 31h117.3a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-117.3z" fill="#1d7a55"/>
+<text x="219.1" y="41" fill="#1f2328" font-weight="600">0.69</text>
+<path d="M92.3 1V49" stroke="#d1d9e0"/>
+</svg>
